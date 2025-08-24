@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang = "en" >
+<head>
+<title>object in js</title>
+</head>
+<body>
+<script>
+let favoritefruits = ["mango","banana","apple"];
+  document.write(favoriteFruits[0] + "<br>");   // Mango
+  document.write(favoriteFruits[2]);            // Apple
+  document.write(favoriteFruits.join(", "));    // Output: Mango, Banana, Apple
+favoritefruits.pop();
+document.write(favoritefruits);// output:["mango","banana"]
+let favoriteBook = {
+    title: "Harry Potter",
+    author: "J.K. Rowling",
+    pages: 300
+};
+
+document.write(favoriteBook.title, "<br>"); // Harry Potter
+document.write(favoriteBook["author"], "<br>"); // J.K. Rowling
+</script>
